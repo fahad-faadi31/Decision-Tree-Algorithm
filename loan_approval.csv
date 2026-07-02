@@ -1,0 +1,31 @@
+Gender,Education,Married,Employment,Income,CreditScore,LoanApproved
+Male,Graduate,Yes,Private,55000,720,Yes
+Female,Graduate,No,Government,62000,760,Yes
+Male,High School,Yes,Private,35000,620,No
+Female,Graduate,Yes,Business,70000,780,Yes
+Male,Graduate,No,Private,48000,680,Yes
+Female,High School,No,Private,28000,580,No
+Male,Graduate,Yes,Government,80000,810,Yes
+Female,Graduate,Yes,Business,65000,750,Yes
+Male,High School,No,Private,30000,590,No
+Female,Graduate,No,Government,54000,700,Yes
+Male,Graduate,Yes,Business,90000,830,Yes
+Female,High School,Yes,Private,32000,610,No
+Male,Graduate,No,Government,60000,740,Yes
+Female,Graduate,Yes,Private,52000,690,Yes
+Male,High School,Yes,Business,40000,640,No
+Female,Graduate,No,Private,45000,670,Yes
+Male,Graduate,Yes,Government,75000,790,Yes
+Female,High School,No,Business,27000,560,No
+Male,Graduate,No,Private,50000,710,Yes
+Female,Graduate,Yes,Government,68000,770,Yes
+Male,High School,Yes,Private,36000,630,No
+Female,Graduate,No,Business,72000,800,Yes
+Male,Graduate,Yes,Private,58000,725,Yes
+Female,High School,Yes,Government,39000,650,No
+Male,Graduate,No,Business,61000,735,Yes
+Female,Graduate,Yes,Private,53000,705,Yes
+Male,High School,No,Government,34000,600,No
+Female,Graduate,No,Business,76000,815,Yes
+Male,Graduate,Yes,Government,85000,840,Yes
+Female,High School,Yes,Private,31000,590,No
